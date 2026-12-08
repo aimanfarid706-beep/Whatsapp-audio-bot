@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meme Audio Bot</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #101b22;
+      color: white;
+      text-align: center;
+    }
+    .container {
+      max-width: 600px;
+      margin: 100px auto;
+      padding: 25px;
+    }
+    .logo {
+      font-size: 65px;
+    }
+    h1 {
+      color: #25d366;
+    }
+    p {
+      color: #d0d7de;
+      line-height: 1.7;
+    }
+    .tag {
+      background: #1e3038;
+      padding: 12px;
+      border-radius: 10px;
+      margin-top: 25px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo">🎵</div>
+    <h1>Meme Audio Bot</h1>
+    <p>
+      Selamat datang ke Meme Audio Bot!
+      Projek bot WhatsApp untuk memproses
+      video dan menghasilkan audio meme.
+    </p>
+    <div class="tag">
+      🤖 WhatsApp Automation Project
+    </div>
+    <p>© 2026 Meme Audio Bot</p>
+  </div>
+</body>
+</html>
